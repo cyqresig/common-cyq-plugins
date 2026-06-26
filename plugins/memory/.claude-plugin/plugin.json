@@ -1,0 +1,9 @@
+{
+  "name": "memory",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the memory MCP server for persistent memory across sessions.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "memory", "persistence", "sessions"]
+}

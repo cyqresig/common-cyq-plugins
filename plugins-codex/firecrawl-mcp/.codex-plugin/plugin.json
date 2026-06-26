@@ -1,0 +1,18 @@
+{
+  "name": "firecrawl-mcp",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes Firecrawl MCP tools for web scraping and crawling.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "firecrawl", "web-scraping", "crawling"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Firecrawl MCP",
+    "shortDescription": "Web scraping and crawling through Firecrawl MCP.",
+    "longDescription": "Connect Codex to Firecrawl MCP tools for web scraping and crawling.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read"]
+  }
+}

@@ -1,0 +1,6 @@
+This plugin contains Codex-focused guidance adapted from:
+
+- Anthropic Claude Code plugin-dev, licensed under Apache License 2.0.
+- Everything Claude Code Codex plugin conventions, licensed under MIT.
+
+The implementation in this directory targets Codex plugin development and does not claim feature parity with Claude Code plugin runtime APIs.

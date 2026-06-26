@@ -1,0 +1,17 @@
+{
+  "name": "common-rules",
+  "version": "0.1.0",
+  "description": "Codex rules plugin that provides always-on rules for synchronization into workspace AGENTS.md.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["codex", "rules", "agents"],
+  "interface": {
+    "displayName": "Common Rules",
+    "shortDescription": "Always-on rules synchronized into AGENTS.md.",
+    "longDescription": "Provides markdown rule files for the marketplace-level sync-codex-rules.sh script to compile into the workspace AGENTS.md managed rules block.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "filesystem": {
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-filesystem", "${user_config.root_path}"],
+    "description": "Filesystem operations using a configured root path"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "playwright",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the Playwright MCP server for browser automation and testing.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "playwright", "browser", "testing"]
+}

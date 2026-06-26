@@ -1,0 +1,18 @@
+{
+  "name": "memory",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the memory MCP server for persistent memory across sessions.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "memory", "persistence", "sessions"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Memory",
+    "shortDescription": "Persistent memory across sessions through MCP.",
+    "longDescription": "Connect Codex to the memory MCP server for persistent memory across sessions.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

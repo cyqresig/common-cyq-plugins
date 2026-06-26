@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "bash",
+      "args": ["-lc", "exec npx -y @modelcontextprotocol/server-filesystem \"${CYQ_FILESYSTEM_ROOT:?Missing CYQ_FILESYSTEM_ROOT}\""],
+      "env_vars": ["CYQ_FILESYSTEM_ROOT"],
+      "description": "Filesystem operations using a configured root path"
+    }
+  }
+}

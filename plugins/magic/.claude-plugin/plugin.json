@@ -1,0 +1,9 @@
+{
+  "name": "magic",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the Magic UI MCP server for Magic UI components.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "magic-ui", "components", "design"]
+}

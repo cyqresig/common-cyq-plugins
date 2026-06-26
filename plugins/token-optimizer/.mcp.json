@@ -1,0 +1,7 @@
+{
+  "token-optimizer": {
+    "command": "npx",
+    "args": ["-y", "token-optimizer-mcp"],
+    "description": "Token optimization for context reduction"
+  }
+}

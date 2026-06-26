@@ -1,0 +1,9 @@
+{
+  "name": "sequential-thinking",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the sequential-thinking MCP server for structured reasoning workflows.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "reasoning", "thinking", "workflow"]
+}

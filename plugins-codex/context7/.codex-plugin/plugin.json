@@ -1,0 +1,18 @@
+{
+  "name": "context7",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the Context7 MCP server for live documentation lookup.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "context7", "documentation", "lookup"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Context7",
+    "shortDescription": "Live documentation lookup through MCP.",
+    "longDescription": "Connect Codex to the Context7 MCP server for live documentation lookup.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read"]
+  }
+}

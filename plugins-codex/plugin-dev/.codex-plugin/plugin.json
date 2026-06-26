@@ -1,0 +1,18 @@
+{
+  "name": "plugin-dev",
+  "version": "0.1.0",
+  "description": "Codex plugin development toolkit with skills for creating Codex plugins, skills, MCP integrations, agent role configs, and validation workflows.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["codex", "plugin-development", "skills", "mcp", "agents"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Plugin Dev",
+    "shortDescription": "Build and validate Codex plugins.",
+    "longDescription": "Guidance and validation workflows for Codex plugin development, adapted from Claude Code plugin-dev concepts and Codex-native plugin conventions.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

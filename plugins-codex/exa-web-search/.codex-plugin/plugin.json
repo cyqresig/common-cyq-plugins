@@ -1,0 +1,18 @@
+{
+  "name": "exa-web-search",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the Exa MCP server for web search, research, and data ingestion.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "exa", "search", "research"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Exa Web Search",
+    "shortDescription": "Web search and research through Exa MCP.",
+    "longDescription": "Connect Codex to the Exa MCP server for web search, research, and data ingestion.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read"]
+  }
+}

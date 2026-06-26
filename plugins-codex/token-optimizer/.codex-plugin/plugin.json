@@ -1,0 +1,18 @@
+{
+  "name": "token-optimizer",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the token-optimizer MCP server for content deduplication and compression.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "tokens", "compression", "optimization"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Token Optimizer",
+    "shortDescription": "Token optimization for context reduction through MCP.",
+    "longDescription": "Connect Codex to the token-optimizer MCP server for content deduplication and compression.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

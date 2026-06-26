@@ -1,0 +1,64 @@
+{
+  "name": "common-cyq-plugins",
+  "owner": {
+    "name": "CYQ"
+  },
+  "plugins": [
+    {
+      "name": "clickhouse",
+      "source": "./plugins/clickhouse"
+    },
+    {
+      "name": "context7",
+      "source": "./plugins/context7"
+    },
+    {
+      "name": "devfleet",
+      "source": "./plugins/devfleet"
+    },
+    {
+      "name": "exa-web-search",
+      "source": "./plugins/exa-web-search"
+    },
+    {
+      "name": "filesystem",
+      "source": "./plugins/filesystem"
+    },
+    {
+      "name": "firecrawl-mcp",
+      "source": "./plugins/firecrawl-mcp"
+    },
+    {
+      "name": "magic",
+      "source": "./plugins/magic"
+    },
+    {
+      "name": "memory",
+      "source": "./plugins/memory"
+    },
+    {
+      "name": "omega-memory",
+      "source": "./plugins/omega-memory"
+    },
+    {
+      "name": "playwright",
+      "source": "./plugins/playwright"
+    },
+    {
+      "name": "sequential-thinking",
+      "source": "./plugins/sequential-thinking"
+    },
+    {
+      "name": "token-optimizer",
+      "source": "./plugins/token-optimizer"
+    },
+    {
+      "name": "figma-dev",
+      "source": "./plugins/figma-dev"
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": "./plugins/mattpocock-skills"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "token-optimizer",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the token-optimizer MCP server for content deduplication and compression.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "tokens", "compression", "optimization"]
+}

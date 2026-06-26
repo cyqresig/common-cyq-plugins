@@ -1,0 +1,7 @@
+{
+  "playwright": {
+    "command": "npx",
+    "args": ["-y", "@playwright/mcp", "--browser", "chrome"],
+    "description": "Browser automation and testing via Playwright"
+  }
+}

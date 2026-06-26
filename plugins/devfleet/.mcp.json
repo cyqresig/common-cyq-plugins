@@ -1,0 +1,7 @@
+{
+  "devfleet": {
+    "type": "http",
+    "url": "${user_config.server_url}",
+    "description": "Multi-agent orchestration"
+  }
+}

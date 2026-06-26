@@ -1,0 +1,18 @@
+{
+  "name": "omega-memory",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the omega-memory MCP server for persistent agent memory and semantic search.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "memory", "semantic-search", "knowledge-graph"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Omega Memory",
+    "shortDescription": "Semantic persistent memory through MCP.",
+    "longDescription": "Connect Codex to the omega-memory MCP server for persistent agent memory, semantic search, and knowledge graphs.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

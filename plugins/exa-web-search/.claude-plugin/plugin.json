@@ -1,0 +1,9 @@
+{
+  "name": "exa-web-search",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the Exa MCP server for web search, research, and data ingestion.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "exa", "search", "research"]
+}

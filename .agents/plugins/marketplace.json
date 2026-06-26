@@ -1,0 +1,176 @@
+{
+  "name": "common-cyq-plugins",
+  "interface": {
+    "displayName": "Common CYQ Plugins"
+  },
+  "plugins": [
+    {
+      "name": "clickhouse",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/clickhouse"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "common-rules",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/common-rules"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "context7",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/context7"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "devfleet",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/devfleet"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "exa-web-search",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/exa-web-search"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "filesystem",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/filesystem"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "firecrawl-mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/firecrawl-mcp"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "magic",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/magic"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "memory",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/memory"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "omega-memory",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/omega-memory"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "playwright",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/playwright"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "plugin-dev",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/plugin-dev"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "sequential-thinking",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/sequential-thinking"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "token-optimizer",
+      "source": {
+        "source": "local",
+        "path": "./plugins-codex/token-optimizer"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

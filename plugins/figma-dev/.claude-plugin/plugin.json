@@ -1,0 +1,13 @@
+{
+  "name": "figma-dev",
+  "version": "0.1.0",
+  "description": "Figma development plugin",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": [
+    "figma",
+    "development",
+    "plugin"
+  ]
+}

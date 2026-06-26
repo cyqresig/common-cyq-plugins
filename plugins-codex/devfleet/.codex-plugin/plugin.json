@@ -1,0 +1,18 @@
+{
+  "name": "devfleet",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the Devfleet MCP server for multi-agent orchestration.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "devfleet", "multi-agent", "orchestration"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Devfleet",
+    "shortDescription": "Multi-agent orchestration through MCP.",
+    "longDescription": "Connect Codex to a Devfleet MCP endpoint for multi-agent orchestration.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

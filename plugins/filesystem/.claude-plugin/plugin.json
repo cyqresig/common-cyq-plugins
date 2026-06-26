@@ -1,0 +1,17 @@
+{
+  "name": "filesystem",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the filesystem MCP server with a user-configured root path.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "filesystem", "files", "storage"],
+  "userConfig": {
+    "root_path": {
+      "type": "directory",
+      "title": "Filesystem root path",
+      "description": "Directory the filesystem MCP server may access.",
+      "required": true
+    }
+  }
+}

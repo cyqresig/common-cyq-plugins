@@ -1,0 +1,18 @@
+{
+  "name": "clickhouse",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the ClickHouse MCP server for analytics queries.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "clickhouse", "analytics", "database"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ClickHouse",
+    "shortDescription": "ClickHouse analytics queries through MCP.",
+    "longDescription": "Connect Codex to the ClickHouse MCP server for analytics queries.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "context7",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the Context7 MCP server for live documentation lookup.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "context7", "documentation", "lookup"]
+}

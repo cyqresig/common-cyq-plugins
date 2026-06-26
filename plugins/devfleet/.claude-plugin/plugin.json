@@ -1,0 +1,18 @@
+{
+  "name": "devfleet",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the Devfleet MCP server for multi-agent orchestration.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "devfleet", "multi-agent", "orchestration"],
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "title": "Devfleet MCP server URL",
+      "description": "URL for the Devfleet MCP endpoint. Use HTTPS for non-local endpoints.",
+      "required": true,
+      "default": "http://localhost:18801/mcp"
+    }
+  }
+}

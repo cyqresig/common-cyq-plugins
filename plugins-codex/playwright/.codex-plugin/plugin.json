@@ -1,0 +1,18 @@
+{
+  "name": "playwright",
+  "version": "0.1.0",
+  "description": "Codex plugin that exposes the Playwright MCP server for browser automation and testing.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "playwright", "browser", "testing"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Playwright",
+    "shortDescription": "Browser automation and testing through MCP.",
+    "longDescription": "Connect Codex to the Playwright MCP server for browser automation and testing.",
+    "developerName": "CYQ",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

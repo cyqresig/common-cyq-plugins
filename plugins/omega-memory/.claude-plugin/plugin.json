@@ -1,0 +1,9 @@
+{
+  "name": "omega-memory",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes the omega-memory MCP server for persistent agent memory and semantic search.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "memory", "semantic-search", "knowledge-graph"]
+}

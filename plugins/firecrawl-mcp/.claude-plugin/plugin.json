@@ -1,0 +1,9 @@
+{
+  "name": "firecrawl-mcp",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that exposes Firecrawl MCP tools for web scraping and crawling.",
+  "author": {
+    "name": "CYQ"
+  },
+  "keywords": ["mcp", "firecrawl", "web-scraping", "crawling"]
+}

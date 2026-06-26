@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "omega-memory": {
+      "command": "uvx",
+      "args": ["omega-memory", "serve"],
+      "description": "Persistent agent memory with semantic search and knowledge graphs"
+    }
+  }
+}
